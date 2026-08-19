@@ -1,38 +1,162 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Relogio Digital</title>
 
+    <meta
+        name="description"
+        content="World Clock - Consulte horários de cidades do mundo inteiro em tempo real."
+    >
+
+    <title>World Clock | Horários do Mundo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
 
-    <div class="container">
-        <h1>Relogio Digital</h1>
-
-        <Section class="relogio">
-            <div>
-                <span id="horas">00</span>
-                <span class="tempo"> Horas</span>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-earth-americas"></i>
             </div>
 
             <div>
-                <span id="minutos">00</span>
-                <span class="tempo">Minutos</span>
+                <h1>World Clock</h1>
+                <span>Horários do mundo em tempo real</span>
+            </div>
+        </div>
+
+        <div class="header-time">
+            <span id="current-location">Sua localização</span>
+            <strong id="local-time">00:00:00</strong>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <div class="hero-content">
+                <span class="badge">
+                    <span class="status-dot"></span>
+                    TEMPO REAL
+                </span>
+
+                <h2>
+                    Acompanhe o horário
+                    <span>do mundo inteiro.</span>
+                </h2>
+
+                <p>
+                    Consulte diferentes fusos horários em um só lugar.
+                    Adicione suas cidades favoritas e acompanhe tudo em tempo real.
+                </p>
             </div>
 
-            <div>
-                <span id="segundos">00</span>
-                <span class="tempo">Minutos</span>
+            <div class="hero-clock">
+                <span id="hero-date">Quarta-feira, 19 de agosto</span>
+                <strong id="hero-time">00:00:00</strong>
+                <small id="hero-zone">America/Sao_Paulo</small>
             </div>
-        </Section>
-        <script src="script.js"></script>
+
+        </section>
+
+        <section class="controls">
+
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Pesquisar cidade ou fuso horário..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <button id="add-city-btn" class="add-button">
+                <i class="fa-solid fa-plus"></i>
+                Adicionar cidade
+            </button>
+
+        </section>
+
+        <section class="favorites-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">MEUS FUSOS</span>
+                    <h3>Horários salvos</h3>
+                </div>
+
+                <span id="city-counter">0 cidades</span>
+            </div>
+
+            <div id="clock-grid" class="clock-grid"></div>
+
+        </section>
+
+        <section id="search-results" class="results-section hidden">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">RESULTADOS</span>
+                    <h3>Adicionar localização</h3>
+                </div>
+            </div>
+
+            <div id="results-list" class="results-list"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            Desenvolvido por
+            <strong>Vitor Fazano</strong>
+        </p>
+
+        <div class="footer-links">
+            <a
+                href="https://github.com/vfazano"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-github"></i>
+                GitHub
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/vitorfazan0/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>
